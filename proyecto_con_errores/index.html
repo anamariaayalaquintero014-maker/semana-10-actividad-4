@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
   <header class="site-header">
     <a class="brand" href="#inicio" aria-label="Ir al inicio">
@@ -22,23 +24,23 @@
       <a href="#inicio">Inicio</a>
       <a href="#menu">Carta</a>
       <a href="#experiencia">Experiencia</a>
-      <a href="#reservass">Reservas</a>
+      <a href="#reservas">Reservas</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="inicio">
-      <div class="hero__contnet">
-        <p class="eyebrow">Coctelería de autor · Medellín</p>
-        <h1>Un bar de altura para noches memorables.</h1>
-        <p>Lúmina combina cocteles artesanales, música selecta y una terraza urbana con vista a la ciudad.</p>
-        <div class="hero__actions">
-          <a class="btn btn-primary" href="#reservas">Reservar mesa</a>
-          <a class="btn btn-secondary" href="#menu">Ver carta</a>
-        </div>
+      <div class="hero__content"></div>
+      <p class="eyebrow">Coctelería de autor · Medellín</p>
+      <h1>Un bar de altura para noches memorables.</h1>
+      <p>Lúmina combina cocteles artesanales, música selecta y una terraza urbana con vista a la ciudad.</p>
+      <div class="hero__actions">
+        <a class="btn btn-primary" href="#reservas">Reservar mesa</a>
+        <a class="btn btn-secondary" href="#menu">Ver carta</a>
+      </div>
       </div>
       <div class="hero__media">
-        <img src="assets/hero-rooftop.svg" alt="Terraza del bar con coctel principal">
+        <img src="assets/terraza-nocturna.avif" alt="Terraza del bar con coctel principal">
       </div>
     </section>
 
@@ -48,54 +50,55 @@
       <article><strong>360°</strong><span>vista urbana</span></article>
     </section>
 
-    <section class="section" id="menú">
-      <div class="section-heading">
-        <p class="eyebrow">Carta recomendada</p>
-        <h2>Sabores diseñados para sorprender</h2>
-        <p>Filtra la carta por categoría y revisa las recomendaciones del bartender.</p>
-      </div>
+    <section class="section" id="menu"></section>
+    <div class="section-heading">
+      <p class="eyebrow">Carta recomendada</p>
+      <h2>Sabores diseñados para sorprender</h2>
+      <p>Filtra la carta por categoría y revisa las recomendaciones del bartender.</p>
+    </div>
 
-      <div class="filters" aria-label="Filtros de carta">
-        <button class="filtro-chip is-active" data-filter="todos">Todos</button>
-        <button class="filtro-chip" data-filter="cocteles">Cocteles</button>
-        <button class="filtro-chip" data-filter="sin-alcohol">Sin alcohol</button>
-        <button class="filtro-chip" data-filter="tapas">Tapas</button>
-      </div>
+    <div class="filters" aria-label="Filtros de carta">
+      <button class="filtro-chip is-active" data-filter="todos">Todos</button>
+      <button class="filtro-chip" data-filter="cocteles">Cocteles</button>
+      <button class="filtro-chip" data-filter="sin-alcohol">Sin alcohol</button>
+      <button class="filtro-chip" data-filter="tapas">Tapas</button>
+    </div>
 
-      <div class="menu-grid">
-        <article class="drink-card" data-category="cocteles">
-          <img src="assets/cocktail-citrico.svg" alt="Coctel Cítrico Dorado">
-          <div>
-            <h3>Cítrico Dorado</h3>
-            <p>Ron especiado, maracuyá, miel de panela y perfume de naranja.</p>
-            <strong>$32.000</strong>
-          </div>
-        </article>
-        <article class="drink-card" data-category="cocteles">
-          <img src="assets/cocktail-rojo.svg" alt="Coctel Bruma Roja">
-          <div>
-            <h3>Bruma Roja</h3>
-            <p>Ginebra, frutos rojos, soda artesanal y humo frío de romero.</p>
-            <strong>$35.000</strong>
-          </div>
-        </article>
-        <article class="drink-card" data-category="sin-alcohol">
-          <img src="assets/cocktail-verde.svg" alt="Bebida Jardín Ahumado">
-          <div>
-            <h3>Jardín Ahumado</h3>
-            <p>Pepino, albahaca, limón mandarino, soda y toque ahumado.</p>
-            <strong>$24.000</strong>
-          </div>
-        </article>
-      </div>
+    <div class="menu-grid">
+      <article class="drink-card" data-category="cocteles">
+        <img src="assets/coctel-dorado.webp" alt="Coctel Cítrico Dorado">
+        <div>
+          <h3>Cítrico Dorado</h3>
+          <p>Ron especiado, maracuyá, miel de panela y perfume de naranja.</p>
+          <strong>$32.000</strong>
+        </div>
+      </article>
+      <article class="drink-card" data-category="cocteles">
+        <img src="assets/coctel rojo.webp" alt="Coctel Bruma Roja">
+        <div>
+          <h3>Bruma Roja</h3>
+          <p>Ginebra, frutos rojos, soda artesanal y humo frío de romero.</p>
+          <strong>$35.000</strong>
+        </div>
+      </article>
+      <article class="drink-card" data-category="sin-alcohol">
+        <img src="assets/coctel verde.jfif" alt="Bebida Jardín Ahumado">
+        <div>
+          <h3>Jardín Ahumado</h3>
+          <p>Pepino, albahaca, limón mandarino, soda y toque ahumado.</p>
+          <strong>$24.000</strong>
+        </div>
+      </article>
+    </div>
     </section>
 
     <section class="experience" id="experiencia">
-      <img src="assets/gallery-rooftop.svg" alt="Vista de la terraza nocturna de Lúmina">
+      <img src="assets/terraza-nocturna.avif" alt="Vista de la terraza nocturna de Lúmina">
       <div>
         <p class="eyebrow">La experiencia</p>
         <h2>Música, terraza y atención premium.</h2>
-        <p>Viernes de DJ set, sábados de degustación y domingos de atardecer con mocktails. El sitio está pensado para reservas pequeñas, celebraciones y encuentros después del trabajo.</p>
+        <p>Viernes de DJ set, sábados de degustación y domingos de atardecer con mocktails. El sitio está pensado para
+          reservas pequeñas, celebraciones y encuentros después del trabajo.</p>
         <ul class="feature-list">
           <li>Ambiente lounge con zonas semiprivadas</li>
           <li>Carta digital responsive</li>
@@ -137,4 +140,5 @@
 
   <script src="js/app.js"></script>
 </body>
+
 </html>

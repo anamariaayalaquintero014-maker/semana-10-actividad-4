@@ -1,11 +1,11 @@
-const navButton = document.querySelector('.nav-toggle');
+const navButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#main-nav');
 
 navButton.addEventListener('click', () => {
   nav.classList.toggle('is-open');
 });
 
-const chips = document.querySelectorAll('.filter-chip');
+const chips = document.querySelectorAll('.filtro-chip');
 const cards = document.querySelectorAll('.drink-card');
 
 chips.forEach((chip) => {
@@ -22,7 +22,7 @@ chips.forEach((chip) => {
   });
 });
 
-const form = document.querySelector('#reservaForm');
+const form = document.querySelector('#reserva-form');
 const message = document.querySelector('#mensaje-formulario');
 
 form.addEventListener('submit', (event) => {
